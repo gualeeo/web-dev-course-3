@@ -1,5 +1,5 @@
-# lessons
+# web-dev-course-3
 
-**жирный текст**
+**Repository for an individual JS project**
 
-_наклонный_
+Репозиторий для сдачи сквозного проекта JS
